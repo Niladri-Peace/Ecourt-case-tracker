@@ -1,0 +1,18 @@
+# === Ignore everything by default ===
+*
+
+# === Allow only the following files/folders ===
+!app.py
+!selenium_scraper.py
+!requirements.txt
+!README.md
+!LICENSE
+!Dockerfile
+!docker-compose.yml
+!.gitignore
+!.env.sample
+!test_app.py
+
+# Allow templates folder and its content
+!templates/
+!templates/**
